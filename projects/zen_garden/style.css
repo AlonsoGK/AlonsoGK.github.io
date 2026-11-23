@@ -1,0 +1,34 @@
+/*
+  ITD110 Zen Garden Project
+  Your name:
+  Your design concept (one sentence):
+
+  All of your CSS goes in this file.
+*/
+body{
+    background-color:lemonchiffon
+}
+.submenu {
+    display: none;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+.first-color { 
+	background: #323643; 
+}
+	
+.second-color { 
+	background: #606470; 
+}
+
+.third-color { 
+	background: #93deff; 
+}
+
+.fourth-color { 
+	background: #f7f7f7; 
+}
+

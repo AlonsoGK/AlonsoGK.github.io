@@ -1,12 +1,36 @@
 /*
   ITD110 Zen Garden Project
-  Your name:
+  Your name:Brandon Alonso Granadis Korsrimongkol
   Your design concept (one sentence):
 
   All of your CSS goes in this file.
 */
+header{
+    border: 1px Black Solid;
+    margin: 20px; 
+    padding: 100px;
+    text-align:left;
+    background-color:rgb(245,242,232);
+    color:white;
 body{
-    background-color:lemonchiffon
+        background-color:lemonchiffon;
+        font-family: "Times New Roman"
+}
+
+.first-color { 
+	background: #e3e8f8; 
+}
+	
+.second-color { 
+	background: #c0c5cd; 
+}
+
+.third-color { 
+	background: #3e588f; 
+}
+
+.fourth-color { 
+	background: #203562; 
 }
 .submenu {
     display: none;

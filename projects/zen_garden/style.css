@@ -8,15 +8,31 @@
 header{
     border: 1px Black Solid;
     margin: 20px; 
-    padding: 100px;
+    padding: 50px;
     text-align:left;
     background-color:rgb(245,242,232);
     color:white;
+}
 body{
-        background-color:lemonchiffon;
+        background-color:white;
         font-family: "Times New Roman"
 }
-
+#disclaimer1{
+    background-color:red;
+    padding:2px;
+}
+ul{
+    display:flex ;
+    flex-direction:row;
+    list-style: none;
+    padding:0;
+    margin:0;
+    justify-content:space-evenly;
+}
+.hero-image{
+    width:80vw;
+    height:50vw;
+}
 .first-color { 
 	background: #e3e8f8; 
 }
@@ -40,19 +56,3 @@ body{
 .menu-item:focus-within .submenu {
     display: block;
 }
-.first-color { 
-	background: #323643; 
-}
-	
-.second-color { 
-	background: #606470; 
-}
-
-.third-color { 
-	background: #93deff; 
-}
-
-.fourth-color { 
-	background: #f7f7f7; 
-}
-

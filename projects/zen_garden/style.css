@@ -20,7 +20,7 @@ body{
 #disclaimer1{
     background-color:red;
     padding:2px;
-}
+} 
 ul{
     display:flex ;
     flex-direction:row;
@@ -28,10 +28,26 @@ ul{
     padding:0;
     margin:0;
     justify-content:space-evenly;
-}
+    border: 3px solid black;
+}  
 .hero-image{
     width:80vw;
     height:50vw;
+}
+footer{
+    background-color:lightblue;
+}
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width:  1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.card-list img{
+    width: 50%;
+    height: auto;
 }
 .first-color { 
 	background: #e3e8f8; 
@@ -55,4 +71,5 @@ ul{
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
+    padding:5px;
 }

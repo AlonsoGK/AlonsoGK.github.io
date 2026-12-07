@@ -20,6 +20,7 @@ body{
 #disclaimer1{
     background-color:red;
     padding:2px;
+    text-align:center;
 } 
 ul{
     display:flex ;
@@ -49,20 +50,14 @@ footer{
     width: 50%;
     height: auto;
 }
-.first-color { 
-	background: #e3e8f8; 
+.quick-link-list {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 100px; 
 }
-	
-.second-color { 
-	background: #c0c5cd; 
-}
-
-.third-color { 
-	background: #3e588f; 
-}
-
-.fourth-color { 
-	background: #203562; 
+.quick-list img{
+    width:50%;
+    height:auto;
 }
 .submenu {
     display: none;

@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
   Your name:Brandon Alonso Granadis Korsrimongkol
-  Your design concept (one sentence):
+  Your design concept (one sentence):ANGRY(Shades of red)
 
   All of your CSS goes in this file.
 */
@@ -14,7 +14,7 @@ header{
     color:white;
 }
 body{
-        background-color:white;
+        background-color:#B21807;
         font-family:"Times New Roman";
         border:3px solid black;
 }
@@ -25,27 +25,32 @@ body{
     font-size:25px;
 }
 img{
-    max-width:75%;
+    max-width:73%;
     height:auto;
 }
 p{
     font-size:20px;
 }
 ul{
-    display:flex ;
-    flex-direction:row;
+    display:flex;
     list-style: none;
     padding:0;
-    margin:100;
+    margin:100px;
     justify-content:space-evenly;
-    border: 3px solid black;
+    background-color:#B21807;
 }  
+a{
+    color: black;
+}
+img{
+    filter: grayscale(100%);
+}
 .hero-image{
     width:80vw;
     height:50vw;
 }
 footer{
-    background-color:lightblue;
+    background-color:#B21807;
 }
 .card-list {
     display:grid;
@@ -66,15 +71,14 @@ footer{
     justify-content: center;
     align-items: center;
     border: 3px solid black;
+    background-color:#C24641;
 }
+#site-header{
+    background-color:#C24641;
 .quick-link-list {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 100px; 
-}
-.quick-list img{
-    width:50%;
-    height:auto;
 }
 .submenu {
     display: none;
@@ -84,4 +88,8 @@ gap: 100px;
 .menu-item:focus-within .submenu {
     display: block;
     padding:5px;
+}
+a img{
+    max-width: 200px;
+    height: auto;
 }

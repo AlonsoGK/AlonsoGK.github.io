@@ -15,19 +15,28 @@ header{
 }
 body{
         background-color:white;
-        font-family: "Times New Roman"
+        font-family:"Times New Roman";
+        border:3px solid black;
 }
 #disclaimer1{
     background-color:red;
     padding:2px;
     text-align:center;
-} 
+    font-size:25px;
+}
+img{
+    max-width:75%;
+    height:auto;
+}
+p{
+    font-size:20px;
+}
 ul{
     display:flex ;
     flex-direction:row;
     list-style: none;
     padding:0;
-    margin:0;
+    margin:100;
     justify-content:space-evenly;
     border: 3px solid black;
 }  
@@ -39,16 +48,24 @@ footer{
     background-color:lightblue;
 }
 .card-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    max-width:  1200px;
-    margin: 0 auto;
-    padding: 20px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:10px;
+    max-width:1200px;
+    margin:0 auto;
+    padding:20px;
 }
 .card-list img{
     width: 50%;
     height: auto;
+}
+#hero{
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
 }
 .quick-link-list {
 display: grid;

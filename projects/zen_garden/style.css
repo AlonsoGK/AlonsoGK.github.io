@@ -75,6 +75,7 @@ footer{
 }
 #site-header{
     background-color:#C24641;
+}
 .quick-link-list {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
